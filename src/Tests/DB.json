@@ -1,0 +1,64 @@
+{
+    "events": {
+        "Alpha": {
+            "Description": "",
+            "Fav": false,
+            "Frequency": "",
+            "Keyword": "",
+            "Notified": false,
+            "Title": "Alpha",
+            "date": "2025-04-10",
+            "priority": 10,
+            "time": "",
+            "type": "Type1"
+        },
+        "Beta": {
+            "Description": "",
+            "Fav": false,
+            "Frequency": "",
+            "Keyword": "",
+            "Notified": false,
+            "Title": "Beta",
+            "date": "2025-04-15",
+            "priority": 10,
+            "time": "",
+            "type": "Type1"
+        },
+        "Conference": {
+            "Description": "",
+            "Fav": false,
+            "Frequency": "",
+            "Keyword": "",
+            "Notified": false,
+            "Title": "Conference",
+            "date": "2025-04-11",
+            "priority": 3,
+            "time": "",
+            "type": "Work"
+        },
+        "Lunch": {
+            "Description": "",
+            "Fav": true,
+            "Frequency": "",
+            "Keyword": "",
+            "Notified": false,
+            "Title": "Lunch",
+            "date": "2025-04-12",
+            "priority": 7,
+            "time": "",
+            "type": "Personal"
+        },
+        "Meeting": {
+            "Description": "",
+            "Fav": true,
+            "Frequency": "",
+            "Keyword": "team",
+            "Notified": false,
+            "Title": "Meeting",
+            "date": "2025-04-10",
+            "priority": 5,
+            "time": "",
+            "type": "Work"
+        }
+    }
+}

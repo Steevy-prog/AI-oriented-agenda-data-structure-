@@ -1,0 +1,28 @@
+{
+    "events": {
+        "Mine": {
+            "Description": "I'm the mf GOAT!!",
+            "Fav": true,
+            "Frequency": "",
+            "Keyword": "",
+            "Notified": false,
+            "Title": "Mine",
+            "date": "2025-04-09",
+            "priority": 10,
+            "time": "09:38",
+            "type": ""
+        },
+        "steevy": {
+            "Description": "none",
+            "Fav": true,
+            "Frequency": "",
+            "Keyword": "",
+            "Notified": false,
+            "Title": "steevy",
+            "date": "2025-04-10",
+            "priority": 10,
+            "time": "09:44",
+            "type": ""
+        }
+    }
+}

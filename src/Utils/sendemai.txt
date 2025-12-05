@@ -1,0 +1,53 @@
+[09:35, 08/04/2025] Marion: #include <ctime>
+#include <iostream>
+using namespace std;
+
+bool isLeapYear(int year){
+    return (year % 4 == 0 && year % 100 != 0) || (year % 400 == 0);
+}
+
+bool isValidDate(int day, int month, int year){
+    if (year  < 1900 || month < 1 || month > 12 || day < 1){
+        return false;
+    } 
+    int daysInMonth[] = {31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
+    if(month == 2 && isLeapYear(year) dayInMonth[1]=29;){
+        return day <= daysInMonth[month - 1];
+    }
+    
+    }
+    bool isValidFutureDate(int day, int month, int year, int hour,int minute){
+        if (!isValidDate(day, month, year)){
+            return false;
+        }
+        
+        if(hour < 0 || hour > 23 || minute < 0 || minute > 59){
+            return false;
+        
+
+        }…
+[09:56, 08/04/2025] Marion: while (true) {
+        std::cout << "📅 Date (JJ:MM:AAAA): ";
+        std::getline(std::cin, date);
+        std::cout << "⏰ Heure (HH:MM): ";
+        std::getline(std::cin, heure);
+
+        std::tm tm = {};
+        std::istringstream ss(date + " " + heure);
+        ss >> std::get_time(&tm, "%d:%m:%Y %H:%M");
+
+        if (ss.fail()) {
+            std::cerr << "❌ Format invalide. Veuillez réessayer.\n";
+            continue;
+        }
+
+        std::time_t event_time = std::mktime(&tm);
+        std::time_t now = std::time(nullptr);
+
+        if (event_time == -1 || difftime(event_time, now) <= 0) {
+            std::cerr << "⏱️ La date est invalide ou déjà passée. Réessayez.\n";
+            continue;
+        }
+
+        break; // ✅ Date/heure valide
+    }

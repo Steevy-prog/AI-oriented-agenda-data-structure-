@@ -1,0 +1,40 @@
+#include <iostream>
+#include <fstream>
+#include <nlohmann/json.hpp>
+
+using json = nlohmann::json;
+using namespace std;
+
+bool isJsonFileEmpty(const string& filename) {
+    // Open the file
+    ifstream file(filename);
+    
+    // Check if file is open
+    if (!file.is_open()) {
+        cerr << "Error: Could not open file " << filename << endl;
+        return true;  // Consider file empty if we cannot open it
+    }
+    
+    // Parse the file
+    json j;
+    try {
+        file >> j;  // Read JSON content from the file
+    } catch (const json::parse_error& e) {
+        cerr << "Error: Could not parse JSON in file " << filename << endl;
+        return true;  // Return true if parsing fails (could be empty or malformed)
+    }
+
+    // Check if the parsed JSON is empty
+    return j.empty();
+}
+
+int main() {
+    string filename = "data.json";  // Replace with your file path
+    if (isJsonFileEmpty(filename)) {
+        cout << "The JSON file is empty or could not be parsed." << endl;
+    } else {
+        cout << "The JSON file is not empty." << endl;
+    }
+
+    return 0;
+}
